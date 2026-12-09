@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Context>
+
+
+    <Resource name="cnnPPC_SOS"
+              auth="Container"
+              type="javax.sql.DataSource"
+              maxActive="17"
+              minIdle="5"
+              maxWait="10000"
+              initialSize="3"
+              validationQuery="SELECT 1"
+              validationInterval="30000"
+              removeAbandoned="true"
+              logAbandoned="true"
+              username="XADM_895"
+              password="XASK95P"
+              driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
+              url="jdbc:sqlserver://CW00PYOPD101.zcam.ztech:1433;instanceName=YOP10;databaseName=PPC_SOS"/>
+
+
+    <Resource name="cnnGRAP"
+              auth="Container"
+              type="javax.sql.DataSource"
+              maxActive="17"
+              minIdle="5"
+              maxWait="10000"
+              initialSize="3"
+              validationQuery="SELECT 1"
+              validationInterval="30000"
+              removeAbandoned="true"
+              logAbandoned="true"
+              username="XADM_895"
+              password="XASK95P"
+              driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
+              url="jdbc:sqlserver://CW00PCOGDD01.zres.ztech;instanceName=COP10;databaseName=GRAP"/>
+
+
+    <Resource name="cnnPPC_BONITA"
+              auth="Container"
+              type="javax.sql.DataSource"
+              maxActive="17"
+              minIdle="5"
+              maxWait="10000"
+              initialSize="3"
+              validationQuery="SELECT 1"
+              validationInterval="30000"
+              removeAbandoned="true"
+              logAbandoned="true"
+              username="XADM_895"
+              password="XASK95P"
+              driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
+              url="jdbc:sqlserver://CW00PCOGDD01.zres.ztech;instanceName=COP10;databaseName=PPC_BONITA"/>
+
+
+    <Resource name="cnnPPC_ARH"
+              auth="Container"
+              type="javax.sql.DataSource"
+              maxActive="17"
+              minIdle="5"
+              maxWait="10000"
+              initialSize="3"
+              validationQuery="SELECT 1"
+              validationInterval="30000"
+              removeAbandoned="true"
+              logAbandoned="true"
+              username="XADM_895"
+              password="XASK95P"
+              driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
+              url="jdbc:sqlserver://CW00PCOGDD01.zres.ztech;instanceName=COP10;databaseName=PPC_ARH"/>
+
+	<Resource name="cnnPPC_GIIC"
+              auth="Container"
+              type="javax.sql.DataSource"
+              maxActive="17"
+              minIdle="5"
+              maxWait="10000"
+              initialSize="3"
+              validationQuery="SELECT 1"
+              validationInterval="30000"
+              removeAbandoned="true"
+              logAbandoned="true"
+              username="XADM_895"
+              password="XASK95P"
+              driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
+              url="jdbc:sqlserver://CW00PYOPD101.zcam.ztech:1433;instanceName=YOP10;databaseName=PPC_GIIC"/>
+
+	<Resource name="cnnPPC_TM"
+              auth="Container"
+              type="javax.sql.DataSource"
+              maxActive="17"
+              minIdle="5"
+              maxWait="10000"
+              initialSize="3"
+              validationQuery="SELECT 1"
+              validationInterval="30000"
+              removeAbandoned="true"
+              logAbandoned="true"
+              username="XADM_895"
+              password="XASK95P"
+              driverClassName="com.microsoft.sqlserver.jdbc.SQLServerDriver"
+              url="jdbc:sqlserver://CW00PYOPD101.zcam.ztech:1433;instanceName=YOP10;databaseName=PPC_TM"/>
+
+
+</Context>
